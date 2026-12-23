@@ -1,0 +1,79 @@
+{
+  "config": {
+    "hw_platform": ["MTP", "Surf", "RCM", "QRD"],
+    "soc_id": ["557", "577","614"],
+    "panel": ["tm_vtdr6126A_1080x1272_dsc_vid_cli_v1"]
+  },
+  "stk3bfx_0_private":{
+    "owner": "sns_stk3bfx",
+    ".config":{
+      "owner": "sns_stk3bfx",
+      "tf_param_id":{ "type": "int", "ver": "10101010",
+        "data": "2"
+      },
+      "p_sync_radio_24":{ "type": "flt", "ver": "10101010",
+        "data": "39381.0"
+      },
+      "p_sync_radio_30":{ "type": "flt", "ver": "10101010",
+        "data": "39381.0"
+      },
+      "p_sync_radio_60":{ "type": "flt", "ver": "10101010",
+        "data": "39381.0"
+      },
+      "p_sync_radio_90":{ "type": "flt", "ver": "10101010",
+        "data": "39381.0"
+      },
+      "p_sync_radio_120":{ "type": "flt", "ver": "10101010",
+        "data": "39381.0"
+      },
+      "p_sync_radio_165":{ "type": "flt", "ver": "10101010",
+        "data": "39381.0"
+      },
+      "ps_tmcli_reg_gpio_set1":{ "type": "int", "ver": "10101010",
+        "data": "86"
+      },
+      "ps_tmcli_reg_ps_irdr":{ "type": "int", "ver": "10101010",
+        "data": "15"
+      },
+      "ps_tmcli_reg_enable_irdr":{ "type": "int", "ver": "10101010",
+        "data": "4"
+      }
+    }
+  },
+  "stk3bfx_0_platform":{
+    "owner": "sns_stk3bfx",
+    ".als":{
+      "owner": "sns_stk3bfx",
+      ".lux_coefs":{
+        "owner": "sns_stk3bfx",
+        "lux_dgf":{ "type": "flt", "ver": "10101010",
+          "data": "0.001"
+        },
+        "ch0_coef":{ "type": "flt", "ver": "10101010",
+          "data": "13.53990525"
+        },
+        "ch1_coef":{ "type": "flt", "ver": "10101010",
+          "data": "121.875788"
+        },
+        "ch2_coef":{ "type": "flt", "ver": "10101010",
+          "data": "-25.06527046"
+        },
+        "ch3_coef":{ "type": "flt", "ver": "10101010",
+          "data": "-6.23179053"
+        }
+      }
+    },
+	".ps":{
+      "owner": "sns_stk3bfx",
+      ".fac_cal":{
+        "owner": "sns_stk3bfx",
+        "default_near_threshold":{ "type": "flt", "ver": "10101010",
+          "data": "1500.0"
+        },
+        "default_far_threshold":{ "type": "flt", "ver": "10101010",
+          "data": "1200.0"
+        }
+      }
+    }
+  }
+}

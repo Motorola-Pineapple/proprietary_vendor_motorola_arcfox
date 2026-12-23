@@ -1,0 +1,92 @@
+{
+  "config":{
+    "hw_platform": ["MTP", "Surf", "RCM", "QRD"],
+    "soc_id": ["557", "577","614"],
+    "ro.vendor.hw.revision": ["evt","dvt1a","dvt1b"]
+  },
+
+  "mmc56x3x_0_platform":{
+    "owner": "sns_mmc56x3x",
+    ".orient":{
+      "owner": "sns_mmc56x3x",
+      "x":{ "type": "str", "ver": "1",
+        "data": "+z"
+      },
+      "y":{ "type": "str", "ver": "1",
+        "data": "-y"
+      },
+      "z":{ "type": "str", "ver": "1",
+        "data": "+x"
+      }
+    },
+    ".mag":{
+      "owner": "sns_mmc56x3x",
+      ".fac_cal":{
+        "owner": "sns_mmc56x3x",
+        ".corr_mat":{
+          "owner": "sns_mmc56x3x",
+          "0_0":{ "type": "flt", "ver": "1",
+            "data": "0.790463"
+          },
+          "0_1":{ "type": "flt", "ver": "1",
+            "data": "-0.117777"
+          },
+          "0_2":{ "type": "flt", "ver": "1",
+            "data": "-0.016258"
+          },
+          "1_0":{ "type": "flt", "ver": "1",
+            "data": "-0.188667"
+          },
+          "1_1":{ "type": "flt", "ver": "1",
+            "data": "0.989588"
+          },
+          "1_2":{ "type": "flt", "ver": "1",
+            "data": "0.026649"
+          },
+          "2_0":{ "type": "flt", "ver": "1",
+            "data": "-0.050796"
+          },
+          "2_1":{ "type": "flt", "ver": "1",
+            "data": "-0.081627"
+          },
+          "2_2":{ "type": "flt", "ver": "1",
+            "data": "1.141343"
+          }
+        }
+      },
+      ".fac_cal_2":{
+        "owner": "sns_mmc56x3x",
+        ".corr_mat":{
+          "owner": "sns_mmc56x3x",
+          "0_0":{ "type": "flt", "ver": "1",
+            "data": "0.788730"
+          },
+          "0_1":{ "type": "flt", "ver": "1",
+            "data": "-0.131111"
+          },
+          "0_2":{ "type": "flt", "ver": "1",
+            "data": "-0.005955"
+          },
+          "1_0":{ "type": "flt", "ver": "1",
+            "data": "-0.172679"
+          },
+          "1_1":{ "type": "flt", "ver": "1",
+            "data": "0.980774"
+          },
+          "1_2":{ "type": "flt", "ver": "1",
+            "data": "0.017542"
+          },
+          "2_0":{ "type": "flt", "ver": "1",
+            "data": "-0.030368"
+          },
+          "2_1":{ "type": "flt", "ver": "1",
+            "data": "-0.093728"
+          },
+          "2_2":{ "type": "flt", "ver": "1",
+            "data": "1.104640"
+          }
+        }
+      }
+    }
+  }
+}

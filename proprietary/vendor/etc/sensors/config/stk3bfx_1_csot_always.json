@@ -1,0 +1,79 @@
+{
+  "config": {
+    "hw_platform": ["MTP", "Surf", "RCM", "QRD"],
+    "soc_id": ["557", "577","614"],
+    "panel": ["csot01_nt37707_1080x1272_dsc_cmd_cli_v0", "csot_nt37707_1080x1272_dsc_cmd_cli_v1", "csot_nt37707_1080x1272_dsc_cmd_cli_v2"]
+  },
+  "stk3bfx_0_private":{
+    "owner": "sns_stk3bfx",
+    ".config":{
+      "owner": "sns_stk3bfx",
+      "tf_param_id":{ "type": "int", "ver": "10101010",
+        "data": "1"
+      },
+      "p_sync_radio_24":{ "type": "flt", "ver": "10101010",
+        "data": "514637.0"
+      },
+      "p_sync_radio_30":{ "type": "flt", "ver": "10101010",
+        "data": "511831.0"
+      },
+      "p_sync_radio_60":{ "type": "flt", "ver": "10101010",
+        "data": "502049.0"
+      },
+      "p_sync_radio_90":{ "type": "flt", "ver": "10101010",
+        "data": "495790.0"
+      },
+      "p_sync_radio_120":{ "type": "flt", "ver": "10101010",
+        "data": "485158.0"
+      },
+      "p_sync_radio_165":{ "type": "flt", "ver": "10101010",
+        "data": "442271.0"
+      },
+      "ps_tmcli_reg_gpio_set1":{ "type": "int", "ver": "10101010",
+        "data": "6"
+      },
+      "ps_tmcli_reg_ps_irdr":{ "type": "int", "ver": "10101010",
+        "data": "29"
+      },
+      "ps_tmcli_reg_enable_irdr":{ "type": "int", "ver": "10101010",
+        "data": "6"
+      }
+    }
+  },
+  "stk3bfx_0_platform":{
+    "owner": "sns_stk3bfx",
+    ".als":{
+      "owner": "sns_stk3bfx",
+      ".lux_coefs":{
+        "owner": "sns_stk3bfx",
+        "lux_dgf":{ "type": "flt", "ver": "10101010",
+          "data": "0.001"
+        },
+        "ch0_coef":{ "type": "flt", "ver": "10101010",
+          "data": "6.4401"
+        },
+        "ch1_coef":{ "type": "flt", "ver": "10101010",
+          "data": "118.1053"
+        },
+        "ch2_coef":{ "type": "flt", "ver": "10101010",
+          "data": "-27.2934"
+        },
+        "ch3_coef":{ "type": "flt", "ver": "10101010",
+          "data": "-5.5064"
+        }
+      }
+    },
+   ".ps":{
+      "owner": "sns_stk3bfx",
+      ".fac_cal":{
+        "owner": "sns_stk3bfx",
+        "default_near_threshold":{ "type": "flt", "ver": "10101010",
+          "data": "4000.0"
+        },
+        "default_far_threshold":{ "type": "flt", "ver": "10101010",
+          "data": "3400.0"
+        }
+      }
+    }
+  }
+}

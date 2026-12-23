@@ -1,0 +1,46 @@
+{
+  "config": {
+    "hw_platform": ["MTP", "Surf", "RCM", "QRD"],
+    "soc_id": ["557", "577","614"],
+    "ro.vendor.hw.revision": ["evt3","dvt1a","dvt1b","dvt1c","dvt2a","dvt2b"]
+  },
+  "stk3bfx_0_platform":{
+    "owner": "sns_stk3bfx",
+    ".ps_apro":{
+      "owner": "sns_stk3bfx",
+      ".fac_cal":{
+        "owner": "sns_stk3bfx",
+        "near_threshold":{ "type": "flt", "ver": "1",
+          "data": "1400.0"
+        },
+        "far_threshold":{ "type": "flt", "ver": "1",
+          "data": "600.0"
+        },
+        "cover":{ "type": "flt", "ver": "1",
+          "data": "800.0"
+        },
+        "uncover":{ "type": "flt", "ver": "1",
+          "data": "300.0"
+        },
+        "default_near_threshold":{ "type": "flt", "ver": "1",
+          "data": "1400.0"
+        },
+        "default_far_threshold":{ "type": "flt", "ver": "1",
+          "data": "600.0"
+        },
+        "default_cover":{ "type": "flt", "ver": "1",
+          "data": "800.0"
+        },
+        "default_uncover":{ "type": "flt", "ver": "1",
+          "data": "300.0"
+        },
+        "high_coeff":{ "type": "flt", "ver": "1",
+          "data": "1.95"
+        },
+        "low_coeff":{ "type": "flt", "ver": "1",
+          "data": "1.47"
+        }
+      }
+    }
+  }
+}
